@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://larchstudios.dev">
-    <img src="../og-image.jpg" alt="Larch Studios Banner" width="100%" />
+    <img src="https://raw.githubusercontent.com/Larch-Studios/.github/main/og-image.png" alt="Larch Studios Banner" width="100%" />
   </a>
 
   <br /><br />
