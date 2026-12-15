@@ -21,7 +21,7 @@
     <a href="https://github.com/Larch-Studios">
       <img src="https://img.shields.io/badge/GITHUB-Larch--Studios-F4F4F5?style=for-the-badge&labelColor=18181B" alt="GitHub" />
     </a>
-    <a href="mailto:hello@larchstudios.dev">
+    <a href="mailto:buildwithlarch@gmail.com">
       <img src="https://img.shields.io/badge/CONTACT-buildwithlarch@gmail.com-A1A1AA?style=for-the-badge&labelColor=18181B" alt="Email" />
     </a>
   </p>
